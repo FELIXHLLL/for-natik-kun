@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Для моего кирюши</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+        
+        <h1>для мужика с маленькими яйцами</h1>
+        <p>У меня есть для тебя один секрет. Нажми на кнопку ниже, чтобы узнать его</p>
+        
+        <!-- Кнопка -->
+        <button id="secretBtn" onclick="showSecret()">Открыть секрет 🎁</button>
+
+        <!-- Скрытый ответ (изначально не виден) -->
+        <div id="secretMessage" class="hidden-message">
+            <h2>ты лох ибаный</h2>
+            <p>с днем раждения, лопух</p>
+        </div>
+    </div>
+
+    <!-- Скрипт, который открывает текст при нажатии -->
+    <script>
+        function showSecret() {
+            // Находим скрытый блок
+            var message = document.getElementById("secretMessage");
+            // Находим кнопку
+            var btn = document.getElementById("secretBtn");
+            
+            // Показываем блок с текстом
+            message.style.display = "block";
+            // Прячем кнопку, так как она больше не нужна
+            btn.style.display = "none";
+        }
+    </script>
+</body>
+</html>
